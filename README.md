@@ -19,4 +19,4 @@ Ser administrador **no da acceso** a datos de clientes: no existen en el cloud. 
 
 ## Licencia
 
-Uso propio — todos los derechos reservados. Ver [LICENSE](./LICENSE).
+© 2026 Cristian Leonel Osorio. Todos los derechos reservados. Ver [LICENSE](./LICENSE).
